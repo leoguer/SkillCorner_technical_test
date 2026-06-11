@@ -8,7 +8,13 @@ This program reads a log file and applies a set of prioritized rules to each lin
  
 ## Installation
  
-No external dependencies required. The program uses only Python standard library modules (`json`, `sys`).
+No external dependencies required to run the program. It uses only Python standard library modules (`json`, `sys`).
+
+To install test dependencies:
+
+```bash
+pip install -r requirements.txt
+```
 
 ## Usage
 
@@ -24,15 +30,7 @@ python main.py data.log
 |---------|-------------|
 | `make install` | Install test dependencies (pytest) |
 | `make test` | Run all tests |
-| `make run` | Run with default file (`data.log`) |
-| `make run-custom FILE=other.log` | Run with custom file |
-| `make clean` | Remove cache files |
-
-### Example with argument:
-
-```bash
-make run-custom FILE=other.log
-```
+| `make run FILE=data.log` | Run with the specified file |
 
 ## python version
 

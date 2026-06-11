@@ -1,8 +1,9 @@
-.PHONY: install test run run-custom clean
+# Mark targets as phony (not actual files) to ensure they always run
+.PHONY: install test run
 
 # Install dependencies
 install:
-	pip install pytest
+	pip install -r requirements.txt
 
 # Run all tests
 test:
@@ -11,7 +12,3 @@ test:
 # Run the program
 run:
 	python main.py $(FILE)
-	
-# Clean cache files
-clean:
-	rm -rf __pycache__ .pytest_cache *.pyc
