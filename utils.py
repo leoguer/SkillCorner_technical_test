@@ -5,7 +5,7 @@ def process_line(i, line):
         return "Multiple of 5"
     if "$" in line:
         return line.replace(" ", "_")
-    if line.endswith("."):
+    if line.rstrip("\r\n").endswith("."):
         return line
     if line.startswith("{"):
         try:
