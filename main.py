@@ -9,5 +9,5 @@ except IndexError:
 
 with open(filename, "r") as f:
     for i, line in enumerate(f):
-        print(f"{i} : {process_line(i, line.strip())}")
+        print(f"{i} : {process_line(i, line)}")
 
